@@ -1,0 +1,8 @@
+replicaCount: 1
+image: nginx
+appVersion: "1.26"
+service:
+  type: ClusterIP
+  externalPort: 80
+  internalPort: 80
+  name: nginxPort
