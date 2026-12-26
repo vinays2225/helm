@@ -5,4 +5,4 @@ service:
   type: ClusterIP
   externalPort: 80
   internalPort: 80
-  name: nginxPort
+  name: nginx-port
