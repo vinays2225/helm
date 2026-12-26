@@ -2,4 +2,4 @@ apiVersion: v2
 name: nginx
 version: 0.2.0
 description: charts nginx demo
-appVersion: "1.26" 
+appVersion: "1.30" 
